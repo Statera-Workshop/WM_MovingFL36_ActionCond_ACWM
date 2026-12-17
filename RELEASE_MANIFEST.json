@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "wm_acwm_10k_model.pth",
+      "run": "wm_acwm_10k",
+      "sha256": "ba23f4e8f8791417adc056fbe3efe14cc4d5a045cee2ca5850eced7edff447ef",
+      "bytes": 3129632
+    }
+  ]
+}
