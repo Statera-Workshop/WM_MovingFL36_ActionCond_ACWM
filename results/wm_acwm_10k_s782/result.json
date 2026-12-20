@@ -1,0 +1,34 @@
+{
+  "model": "wm_acwm_10k_s782",
+  "group": "WM",
+  "stage": "S-train",
+  "metric": "rollout_skill_vs_copy",
+  "value": 0.4467250764041998,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-19 21:34:31",
+  "extra": {
+    "item": "Action_Conditioned_World_Model",
+    "params": 780897,
+    "data": "Moving-FL36 64x64, 10 frames",
+    "steps": 10000,
+    "train_min": 1.7,
+    "eval_mse_model": 601.06131,
+    "eval_mse_copy_last": 1086.37006,
+    "eval_skill": 0.44673,
+    "counterfactual_mse": 719.64412,
+    "cf_ratio": 1.197,
+    "peak_vram_gb": 0.15,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.08108595383912325,
+  "last10_loss": 0.0638812434412539,
+  "steps": 10000,
+  "gpu_h": 0.028,
+  "end": "2026-12-19 21:36:12"
+}
