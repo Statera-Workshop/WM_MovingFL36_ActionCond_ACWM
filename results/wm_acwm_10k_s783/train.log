@@ -1,0 +1,21 @@
+step 500 loss 0.0713 0.1 min
+step 1000 loss 0.0707 0.1 min
+step 1500 loss 0.0674 0.2 min
+step 2000 loss 0.0675 0.3 min
+step 2500 loss 0.0669 0.4 min
+step 3000 loss 0.0684 0.5 min
+step 3500 loss 0.0653 0.5 min
+step 4000 loss 0.0641 0.6 min
+step 4500 loss 0.0664 0.7 min
+step 5000 loss 0.0644 0.8 min
+step 5500 loss 0.0667 0.9 min
+step 6000 loss 0.0635 1.0 min
+step 6500 loss 0.0656 1.0 min
+step 7000 loss 0.0634 1.1 min
+step 7500 loss 0.0636 1.2 min
+step 8000 loss 0.0649 1.3 min
+step 8500 loss 0.0671 1.4 min
+step 9000 loss 0.0611 1.5 min
+step 9500 loss 0.0683 1.5 min
+step 10000 loss 0.0646 1.6 min
+RESULT wm_acwm_10k_s783: rollout_skill_vs_copy=0.4455793294341446 status=ok 
