@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| Action_Conditioned_World_Model (+ Counterfactual_Prediction) | M04 prediction.world_dynamics | self_supervised (future frame) | from_scratch | pass | 0.445 mean over 9 seeds (range 0.431 - 0.462) |
+| Action_Conditioned_World_Model (+ Counterfactual_Prediction) | M04 prediction.world_dynamics | self_supervised (future frame) | from_scratch | pass | 0.441 mean over 11 seeds (range 0.395 - 0.462) |
 
 ## Method
 
@@ -29,6 +29,8 @@ Paper: Action-conditioned video prediction, e.g. Oh et al., NeurIPS 2015 (arXiv:
 | wm_acwm_10k_s784 | 784 | pass | rollout_skill_vs_copy | 0.448 | 0.082 -> 0.064 | 0.03 | eval_skill=0.448, eval_mse_model=600.105, eval_mse_copy_last=1086.370, cf_ratio=1.172, steps=10000, peak_vram_gb=0.150, params=780897 |
 | wm_acwm_10k_s785 | 785 | pass | rollout_skill_vs_copy | 0.462 | 0.082 -> 0.064 | 0.03 | eval_skill=0.462, eval_mse_model=584.168, eval_mse_copy_last=1086.370, cf_ratio=1.187, steps=10000, peak_vram_gb=0.150, params=780897 |
 | wm_acwm_10k_s786 | 786 | pass | rollout_skill_vs_copy | 0.441 | 0.083 -> 0.064 | 0.03 | eval_skill=0.441, eval_mse_model=607.060, eval_mse_copy_last=1086.370, cf_ratio=1.152, steps=10000, peak_vram_gb=0.150, params=780897 |
+| wm_acwm_10k_s787 | 787 | pass | rollout_skill_vs_copy | 0.395 | 0.082 -> 0.064 | 0.03 | eval_skill=0.395, eval_mse_model=656.953, eval_mse_copy_last=1086.370, cf_ratio=1.176, steps=10000, peak_vram_gb=0.150, params=780897 |
+| wm_acwm_10k_s788 | 788 | pass | rollout_skill_vs_copy | 0.448 | 0.082 -> 0.064 | 0.03 | eval_skill=0.448, eval_mse_model=600.070, eval_mse_copy_last=1086.370, cf_ratio=1.170, steps=10000, peak_vram_gb=0.150, params=780897 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
